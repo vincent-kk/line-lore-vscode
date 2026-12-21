@@ -2,12 +2,25 @@
 
 ## [1.0.1] - 2026-12-22
 
-### Added
-
 ### Changed
+
+- **@lumy-pack/line-lore**: Updated dependency from 0.0.9 to 0.2.0
+- **PR selection**: When several merged PRs contain a commit, the earliest-merged PR is returned regardless of the checked-out branch
+- **Confidence labels**: The Detail Panel shows `structural` for PRs found through the merge chain and `heuristic` for outer merges and unconfirmed numbers
+- **PR cache**: The cache moves to a new namespace, so results cached by earlier versions are not reused
 
 ### Fixed
 
+- **PR links without API access**: PRs found without the platform API carry a link built from the remote, so the hover, inline CodeLens, and Copy PR Link work for them; numbers refused by the owner check still have no link
+- **Blame details**: Author, email, date, and original path are kept on every line of a commit, not only its first line
+- **Renamed files**: Lines changed before a rename are checked for cosmetic changes on the path they had in the blamed commit; quoted non-ASCII paths are unquoted
+- **Remote URLs**: User names, passwords, tokens, and ports are dropped; any scp-style user (`deploy@host:owner/repo`), `ssh://host:port/…`, trailing `/` and `.git/`, and mixed-case hosts are accepted; URLs containing `?` or `#` are rejected
+- **Platform detection**: Hosts are detected in this order: `github.com` and `gitlab.com`, git config `line-lore.<host>.platform`, a host label starting with `gitlab` (GitLab self-hosted), then GitHub Enterprise; no `gh` call is made for a GitLab host
+- **Local PR resolution**: A `(#N)` commit subject is confirmed only when GitHub committed it, and the innermost merge that brought the commit in is taken; a merge the owner check would refuse, such as one from a fork, is confirmed through the platform API when one is available
+- **Repository lookup**: Tracing finds the repository from the file's location, so it works when the workspace folder is a parent folder of the repository
+- **Signed commits**: `log.showSignature=true` no longer adds signature lines to the commit graph
+- **Root commits**: Root commits produce a diff and a patch ID instead of failing silently
+- **Git failures**: A git command that times out, is killed, or exceeds the output buffer fails instead of returning partial output as a success
 
 ## [1.0.0] - 2026-03-27
 
