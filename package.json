@@ -2,7 +2,7 @@
   "name": "pr-tracer",
   "displayName": "PR Tracer",
   "description": "Trace any code line back to its origin Pull Request",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "publisher": "vincent-kkelvin",
   "repository": {
     "type": "git",

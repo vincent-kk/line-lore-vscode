@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.0.1] - 2026-12-22
+
+### Added
+
+### Changed
+
+### Fixed
+
+
 ## [1.0.0] - 2026-03-27
 
 Initial public release as **PR Tracer**.
