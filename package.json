@@ -186,11 +186,10 @@
     }
   },
   "dependencies": {
-    "@lumy-pack/line-lore": "0.0.9"
+    "@lumy-pack/line-lore": "^0.2.0"
   },
   "devDependencies": {
     "@eslint/js": "^9.13.0",
-    "prettier": "^3.8.1",
     "@stylistic/eslint-plugin": "^2.9.0",
     "@types/node": "^22",
     "@types/vscode": "^1.85.0",
@@ -198,6 +197,7 @@
     "esbuild": "^0.25.0",
     "eslint": "^9.13.0",
     "npm-run-all": "^4.1.5",
+    "prettier": "^3.8.1",
     "typescript": "^5.8.0",
     "typescript-eslint": "^8.26.0",
     "vitest": "^3.1.0"
